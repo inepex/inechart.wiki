@@ -20,6 +20,6 @@ You can use ingoing and outgoing events.
 
 If you use an !AbsolutePanel, you have to set it's size with the setPixelSize(int width, int height) method, right after the instantiating.
 
-### Charts are not displayed in IE7, IE8 =
+### Charts are not displayed in IE7, IE8 
 
 In these browsers !IneChart uses !ExplorerCanvas (excanvas.js) to draw graphics. It is important in this case, to call the update() method on a chart only after it has been added to the document.
