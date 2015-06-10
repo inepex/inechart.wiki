@@ -3,7 +3,7 @@
 # What is our purpose with IneChart?
 Originally IneChart was created for our Inepex LBS (Location Based Services) project. Our purpose was to be able to create simple but, nice looking charts and graphs for our high density data APIs.
 
-At the beginning we used [http://link.com gChart] but it was not flexible enough for our AJAX architecture. Key features was dynamic zooming and scaling with lazy-loading.
+At the beginning we used gChart but it was not flexible enough for our AJAX architecture. Key features was dynamic zooming and scaling with lazy-loading.
 
 We tough, that it would be usable for the GWT developer community, so made here an open source project. We would like to improve IneChart to make well designed and impressive charts.
 
