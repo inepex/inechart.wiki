@@ -2,13 +2,11 @@
 You will need to install maven, an svn client, and an Eclipse wiht m2eclipse and google plugins.
 
 # Steps of getting the source =
-Checkout the sources of IneChart, IneGraphics and test project.
-```
-svn checkout https://inechart.googlecode.com/svn/trunk/ . --username <your_user>
-```
+Checkout the sources of IneChart, IneGraphics and test project from GitHub.
+
 Be careful! This will create project folders in the actual directory.
 
-= Build using maven =
+# Build using maven #
 At this time you have to use your local maven repository and install projects there.
 
 ```
