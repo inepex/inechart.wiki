@@ -9,13 +9,11 @@ With the following code, you can initialize a simple example.
 The !DataTranslator class is used for generate random data, for testing. It could be found in the !IneChartingTest project, which will be downloadable later. If You don't use thi class, you have to give the datas in an other way.
 
 Insert to your gwt.xml the following line:
-{{{
-<inherits name='com.inepex.inecharting.IneCharting'/>
-}}}
+`<inherits name='com.inepex.inecharting.IneCharting'/>`
 The following code to your onModuleLoad method:
-{{{
-@Override
-public void onModuleLoad() {
+
+`@Override
+ public void onModuleLoad() {
 
         //DataTranslator is only for testing purposes!
 	TreeMap<Double, Double> data = DataTranslator.generateRandomDataForChart();
@@ -29,33 +27,31 @@ public void onModuleLoad() {
 	chart.addCurve(new Curve("TEST", data));
 		
 	RootPanel.get().add(chart);
-}
-}}}
+}`
+
 
 !IneChart needs to be instantiated with a properties object. This should be an instance of IneChartingProperties. You can set the size of the canvas, padding and default viewport position.
 After those, you can add curves to the chart.
 
-==Set the chart's display properties==
+##Set the chart's display properties
 
 You can set how your points, axises, curves and shapes should look.
-We use the !Shape-/!Axis-/!PointDrawingInfo and !CurveDrawingPolicy classes. This example is about setting the default !PointDrawingInfo. 
+We use the Shape-/Axis-/PointDrawingInfo and !CurveDrawingPolicy classes. This example is about setting the default !PointDrawingInfo. 
 First, you have to add a state. State can be one of the followings: VISIBLE, ACTIVE, FOCUSED and INVISIBLE. The lines below describe the FOCUSED state.  It means that the focused point will be an ellipse with black, 2 pixels width stroke color, red fill color (with 0.5 opacity) and the height/width of the point will be 8 pixels.
 
-{{{
-properties.addDefaultPointDrawingInfo( 
-              State.FOCUSED, //if point is focused
-              new PointDrawingInfo( 
-		    "black", //stroke Color
-		    2, //stroke width
-		    "red", //fill color
-		    0.5, //fill opacity
-		    true, //has fill?
-		    PointType.ELLIPSE, // point shape
-		    8, //point width in px
-		    8)); //point height in px   
-}}}
 
-==Simple line chart with random generated data==
+`properties.addDefaultPointDrawingInfo(State.FOCUSED, //if point is focused`
+                                      `new PointDrawingInfo( `
+		                      `"black", //stroke Color`
+		                      `2, //stroke width`
+		                      `"red", //fill color`
+		                      `0.5, //fill opacity`
+		                      `true, //has fill?`
+		                      `PointType.ELLIPSE, // point shape`
+		                      `8, //point width in px`
+		                      `8)); //point height in px`
+
+##Simple line chart with random generated data
 
 This picure is about a simple chart made with !IneChart, filled with random data.
 This chart has no fill, rectangle, red points, and blue line.
