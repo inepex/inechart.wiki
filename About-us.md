@@ -8,8 +8,8 @@ At the beginning we used [http://link.com gChart] but it was not flexible enough
 We tough, that it would be usable for the GWT developer community, so made here an open source project. We would like to improve !IneChart to make well designed and impressive charts.
 
 ##Other open source projects
- * [http://code.google.com/p/ineform IneForm]
-   The aim of !IneForm is to provide a framework that makes data listing (through tables) and manipulation (through forms) easy.
+[IneForm](https://github.com/inepex/ineform)
+   The aim of IneForm is to provide a framework that makes data listing (through tables) and manipulation (through forms) easy.
    IneForm is based on GWT technology and is best when a JPA persistence and Java EE beans are used on the backend.
    IneForm encourages the use off classtemplater (classtemplater.inepex.com) for easy generation of customizable forms and tables.
    IneForm's form and table rendering engines are using Java descriptor files.
