@@ -1,4 +1,4 @@
-[http://inepex.com Inepex Ltd.] is a small, progressive IT company in the heart of Budapest, Hungary. It's main business sections are Location Based Services (LBS), Google Web Toolkit (GWT) development, general web development (php, AJAX, HTML 5), mobile application development (Android, iPhone, Windows Mobile).
+[Inepex Ltd.](http://www.inepex.com) is a small, progressive IT company in the heart of Budapest, Hungary. It's main business sections are Location Based Services (LBS), Google Web Toolkit (GWT) development, general web development (php, AJAX, HTML 5), mobile application development (Android, iPhone, Windows Mobile).
 
 # What is our purpose with IneChart?
 Originally IneChart was created for our Inepex LBS (Location Based Services) project. Our purpose was to be able to create simple but, nice looking charts and graphs for our high density data APIs.
@@ -16,4 +16,4 @@ The aim of IneForm is to provide a framework that makes data listing (through ta
    IneForm's form and table rendering engines are using Java descriptor files.
 
 ##Contact
-If you have any ideas, questions, feel free to contact us on [Inepex web page](www.inepex.com)
+If you have any ideas, questions, feel free to contact us on [Inepex web page](http://www.inepex.com)
