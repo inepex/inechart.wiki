@@ -7,7 +7,7 @@ At this time, the project is in beta version. At this time we have only a few ex
 
 ### What is GWT? 
 
-Google Web Toolit (GWT) is a web application framework. You can develop rich AJAX client-server applications with it. [http://code.google.com/intl/hu/webtoolkit/ More]
+Google Web Toolit (GWT) is a web application framework. You can develop rich AJAX client-server applications with it.
 
 ### In which things is !IneChart different from other charting tools? 
 
